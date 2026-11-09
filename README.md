@@ -1,4 +1,4 @@
-# The BAD Lab (Binghamton Ancient DNA Lab)
+# The B-BAD Lab (Binghamton Biomolecules and Ancient DNA Lab)
 
 Our lab investigates ancient human migration, ancestry, health, and identity through cutting-edge biomolecular research.
 
@@ -16,7 +16,7 @@ Our work connects anthropology, archaeology, molecular biology, and computationa
 
 - Establishment of regional isotopic baselines for the Nile Valley and North Africa
 
-The BAD Lab is committed to rigorous laboratory practices, ethical ancient DNA research, and collaborative field partnerships across the globe. We welcome undergraduate, graduate, and postdoctoral researchers who are excited about exploring humanity's shared genetic past through interdisciplinary science.
+The B-BAD Lab is committed to rigorous laboratory practices, ethical ancient DNA research, and collaborative field partnerships across the globe. We welcome undergraduate, graduate, and postdoctoral researchers who are excited about exploring humanity's shared genetic past through interdisciplinary science.
 
  # Our Focus
 

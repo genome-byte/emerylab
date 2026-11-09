@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Join the BAD Lab"
+title: "Join the B-BAD Lab"
 permalink: /join/
 ---
 
@@ -13,7 +13,7 @@ We are currently seeking motivated students, postdoctoral researchers, and colla
 
 ### What We Look For
 
-- Strong interest in archaeological science, genetics, or ancient human populations.
+- Strong interest in archaeological science(s), including genomics, stable isotope analysis, and palaeoproteomics.
 - Commitment to ethical research and collaborative science.
 - Curiosity, creativity, and resilience — working with ancient materials is challenging but rewarding.
 

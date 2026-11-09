@@ -1,6 +1,6 @@
-title: "The BAD Lab"
+title: "The B-BAD Lab"
 logo: "/assets/images/bad_lab.png"
-description: "The Binghamton Ancient DNA Lab — Exploring the Past Through Genomics and Archaeology."
+description: "The Binghamton Biomolecules and Ancient DNA Lab (B-BAD) — Exploring the Past Through Biomolecules, Genomics, and Archaeology."
 remote_theme: "mmistakes/minimal-mistakes@4.24.0"
 
 plugins:
@@ -20,21 +20,26 @@ header_pages:
   - join.md
 
 author:
-  name: "BAD Lab"
-  bio: "The Binghamton Ancient DNA Lab investigates human migrations, ancestry, and health using ancient genomics and isotopic science."
+  name: "B-BAD Lab"
+  bio: "The Binghamton Biomolecules and Ancient DNA Lab (B-BAD) investigates human migrations, ancestry, and health using ancient genomics and isotopic science."
 
 # Social media
 social:
   links:
     - label: "ORCID"
       icon: "fas fa-id-badge"
-      url: "https://orcid.org/your-orcid-id"
-    - label: "Google Scholar"
-      icon: "fas fa-graduation-cap"
-      url: "https://scholar.google.com/citations?user=your-profile-id"
+      url: "https://orcid.org/0009-0000-5769-6983"
     - label: "Email"
       icon: "fas fa-envelope"
-      url: "mailto:yourname@binghamton.edu"
+      url: "mailto:memery@binghamton.edu"
 
 # SEO
 google_site_verification: ""
+
+exclude:
+  - lab_pictures
+  - conference_pictures
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - README.md

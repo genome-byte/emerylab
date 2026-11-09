@@ -16,7 +16,15 @@ Through genomic and isotopic analysis, we explore health conditions, disease pat
 
 ### Methodological Innovation in Ancient DNA
 
-We develop and test new methods for ancient DNA extraction, damage authentication, low-coverage genome imputation, and isotopic baseline modeling.
+We develop and test new methods for ancient DNA extraction, damage authentication, low-coverage genome imputation, and isotopic baseline modeling, including simulation-based evaluation of mitochondrial genome imputation.
+
+### DNA and Protein Recovery from Burned and Degraded Remains
+
+Merging ancient DNA protocols with forensic workflows, we recover STR profiles, mitochondrial genomes, and genome-wide SNP data from thermally altered bones and teeth, with applications in forensic identification and archaeology.
+
+### Palaeoproteomics and ZooMS
+
+We apply collagen peptide mass fingerprinting (ZooMS) and broader palaeoproteomic approaches to identify fragmentary faunal remains and investigate past subsistence, including Unangax̂ whaling in the Aleutian Islands.
 
 ## Past Research
 
@@ -28,10 +36,15 @@ We have maintained active collaborations with archaeologists, museums, and scien
 
 Our previous research examined genetic continuity and change in populations of Upper Egypt during the Pharaonic and Post-Pharaonic periods.
 
-## Poster Presentations
+## Conference Presentations
 
-- Emery, M. and Smith, J. (2024). "Ancient DNA from Nubian Populations: Preliminary Results." Presented at the American Association of Physical Anthropologists Annual Meeting, Chicago, IL.
+<figure class="half">
+  <img src="/assets/images/poster_plummer.jpg" alt="Nathaniel Plummer with his poster on climatic correlates of aDNA degradation">
+  <img src="/assets/images/poster_cozzarelli.jpg" alt="Arianna Cozzarelli with her poster on medieval Nubian population history">
+  <figcaption>B-BAD Lab students presenting posters in 2025.</figcaption>
+</figure>
 
-- Wilson, A. and Emery, M. (2023). "Isotopic Evidence for Migration in Nilotic Populations." Presented at the Society for American Archaeology Annual Meeting, Boston, MA.
+- Plummer N, Cozzarelli A, Stark RJ, Emery MV. 2025. "Climatic Correlates of Ancient DNA Degradation in Globally Distributed Mitochondrial Genomes." Poster presentation.
+- Cozzarelli A, Sirak K, Spake L, Stark RJ, Emery MV. 2025. "Investigating Medieval Nubian Population History Using Ancient Genome-Wide Data." Poster presentation.
 
 **[Read our latest publications →](/publications/)**
