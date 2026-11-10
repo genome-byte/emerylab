@@ -25,19 +25,31 @@ The lab houses a dedicated ancient DNA clean-room suite at Binghamton University
 
 **Dr. Matthew V. Emery**, Assistant Professor of Anthropology, Binghamton University
 
-Dr. Emery is an Assistant Professor of Anthropology at Binghamton University, with a cross-appointment in the School of Pharmacy and Pharmaceutical Sciences. His research is fundamentally interdisciplinary, integrating ancient DNA genomics, forensic DNA methodologies, stable isotope analysis, and palaeoproteomics. He is developing robust pipelines to recover genetic and proteomic data from highly degraded human remains, such as burned bones and teeth, by merging ancient DNA protocols with modern forensic workflows. His efforts engage best-practice approaches for DNA recovery from human and animal skeletal remains retrieved from forensic and archaeological contexts.
+Dr. Emery is an Assistant Professor in the Department of Anthropology at Binghamton University, with a cross-appointment in the School of Pharmacy and Pharmaceutical Sciences. He earned his PhD in Anthropology, Bioarchaeology, and Ancient DNA at McMaster University in 2017, working in the McMaster Ancient DNA Centre and Radiogenic Isotope Laboratory. He was then a Postdoctoral Research Associate in forensic genomics in the Stone Laboratory at Arizona State University, where he led National Institute of Justice funded work on DNA recovery from burned human remains, and a Senior Scientist at Astrea Forensics before joining Binghamton in 2021.
 
-[ORCID](https://orcid.org/0009-0000-5769-6983) · [memery@binghamton.edu](mailto:memery@binghamton.edu)
+His research is fundamentally interdisciplinary, integrating ancient DNA genomics, forensic DNA methodologies, stable isotope analysis, and palaeoproteomics. He develops robust pipelines to recover genetic and proteomic data from highly degraded human remains, such as burned bones and teeth, by merging ancient DNA protocols with modern forensic workflows. He has directed and supervised bioarchaeological fieldwork in Italy, Sudan, Greece, and Pakistan.
+
+[ORCID](https://orcid.org/0009-0000-5769-6983) · [Binghamton faculty profile](https://www.binghamton.edu/anthropology/faculty/profile.html?id=memery) · [memery@binghamton.edu](mailto:memery@binghamton.edu)
 
 ## Lab Members
 
-- **Arianna Cozzarelli**, PhD Student. Medieval Nubian population history using ancient genome-wide data.
-- **Nathaniel Plummer**, MS Student. Ancient mitochondrial genome imputation and climatic correlates of aDNA degradation.
+- **Arianna Cozzarelli**, MA/PhD Student. Medieval Nubian population history using ancient genome-wide data from Ghazali and Old Dongola, Sudan.
+- **Eric Hauptman**, MS Student. Climatic and methodological correlates of post-mortem damage in ancient mitochondrial genomes.
+- **Nathaniel Plummer**, MS Student. Imputation and likelihood-based refinement of ancient mitochondrial genomes.
+- **Petra Peretin**, MA/PhD Student.
+- **Sarah Gilleland**, MA/PhD Student. Sedimentary DNA for palaeoenvironmental reconstruction at Poverty Point, Louisiana.
 
 <figure>
-  <img src="/assets/images/lab_group.jpg" alt="B-BAD Lab members at a conference" style="max-width: 420px;">
-  <figcaption>B-BAD Lab members at a 2025 conference.</figcaption>
+  <img src="/assets/images/lab_group.jpg" alt="B-BAD Lab members at the CABA 2026 meeting in Montreal" style="max-width: 420px;">
+  <figcaption>B-BAD Lab members at the Canadian Association for Biological Anthropology meeting, Montreal, October 2026.</figcaption>
 </figure>
+
+## Alumni
+
+- **Maya Cowen**, MA/PhD, 2026
+- **Hayley Mann**, MA/PhD, 2026
+- **Carita Tham**, MA, University of Waterloo, 2025 (external advisor)
+- **Benjamin Miller**, MA, 2024
 
 ## Our Values
 

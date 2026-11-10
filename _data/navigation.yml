@@ -5,6 +5,8 @@ main:
     url: /research/
   - title: "Publications"
     url: /publications/
+  - title: "News"
+    url: /news/
   - title: "Join Us"
     url: /join/
   - title: "Equipment"
