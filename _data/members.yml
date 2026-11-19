@@ -1,28 +1,30 @@
-- name: Arianna Cozzarelli
-  role: MA/PhD Student
-  photo: /assets/images/people/cozzarelli.jpg
-  bio: Medieval Nubian population history using ancient genome-wide data from Ghazali and Old Dongola, Sudan.
-- name: Eric Hauptman
-  role: MS Student
-  photo: /assets/images/people/hauptman.jpg
-  bio: Climatic and methodological correlates of post-mortem damage in ancient mitochondrial genomes.
-- name: Sara Boudreaux
-  role: MS Student
-  photo: /assets/images/people/boudreaux.jpg
-  bio: ""
-- name: Mary
-  role: Lab Member
-  photo: /assets/images/people/mary.jpg
-  bio: ""
-- name: Nicola
-  role: Lab Member
-  photo: /assets/images/people/nicola.jpg
-  bio: ""
-- name: Sarah Gilleland
-  role: MA/PhD Student
-  photo: ""
-  bio: Sedimentary DNA for palaeoenvironmental reconstruction at Poverty Point, Louisiana.
-- name: Petra Peretin
-  role: MA/PhD Student
-  photo: ""
-  bio: ""
+current:
+  - name: Arianna Cozzarelli
+    role: MA/PhD Student
+    photo: /assets/images/people/cozzarelli.jpg
+    bio: Medieval Nubian population history using ancient genome-wide data from Ghazali and Old Dongola, Sudan.
+  - name: Eric Hauptman
+    role: MS Student
+    photo: /assets/images/people/hauptman.jpg
+    bio: Climatic and methodological correlates of post-mortem damage in ancient mitochondrial genomes.
+  - name: Sara Boudreaux
+    role: MS Student
+    photo: /assets/images/people/boudreaux.jpg
+    bio: ""
+  - name: Mary Lennox
+    role: Lab Member
+    photo: /assets/images/people/mary.jpg
+    bio: ""
+  - name: Nicola Murray
+    role: Lab Member
+    photo: /assets/images/people/nicola.jpg
+    bio: ""
+former:
+  - name: Nathaniel Plummer
+    role: MS, Affiliate Member
+    photo: /assets/images/people/plummer.jpg
+    bio: Imputation and likelihood-based refinement of ancient mitochondrial genomes.
+  - name: Benjamin Miller
+    role: MA 2024, Affiliate Member
+    photo: /assets/images/people/miller.jpg
+    bio: Palaeoproteomic and isotopic analysis of Unangax̂ whale bone from the Aleutian Islands.

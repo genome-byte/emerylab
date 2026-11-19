@@ -33,11 +33,11 @@ His research is fundamentally interdisciplinary, integrating ancient DNA genomic
 
 ## Lab Members
 
-{% include members.html %}
+{% include members.html people=site.data.members.current %}
 
 <figure class="half">
   <img src="/assets/images/people/cozzarelli_lab.jpg" alt="Arianna Cozzarelli pipetting in the teaching lab">
-  <img src="/assets/images/people/nicola_lab.jpg" alt="Nicola at the bench">
+  <img src="/assets/images/people/nicola_lab.jpg" alt="Nicola Murray at the bench">
   <img src="/assets/images/people/hauptman_lab.jpg" alt="Eric Hauptman at the bench">
   <img src="/assets/images/people/boudreaux_lab.jpg" alt="Sara Boudreaux pipetting">
   <figcaption>B-BAD Lab students at the bench.</figcaption>
@@ -48,11 +48,9 @@ His research is fundamentally interdisciplinary, integrating ancient DNA genomic
   <figcaption>Working through double-stranded library prep at the whiteboard.</figcaption>
 </figure>
 
-## Affiliate Members
+## Former B-BAD Members
 
-- **Nathaniel Plummer**, MS. Imputation and likelihood-based refinement of ancient mitochondrial genomes.
-- **Benjamin Miller**, MA, 2024. Palaeoproteomic and isotopic analysis of Unangax̂ whale bone from the Aleutian Islands.
-
+{% include members.html people=site.data.members.former %}
 
 ## Alumni
 
