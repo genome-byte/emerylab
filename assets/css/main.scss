@@ -8,3 +8,27 @@
   max-height: 40px;
   width: auto;
 }
+
+// People grid
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 1.5em 1.25em;
+  margin: 1em 0 2em;
+}
+.member-card { text-align: center; }
+.member-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+.member-photo--empty { background: #e6ece9; }
+.member-name { font-weight: 700; margin-top: 0.6em; }
+.member-role { font-size: 0.8em; color: #6b7a74; text-transform: uppercase; letter-spacing: 0.04em; }
+.member-bio { font-size: 0.8em; line-height: 1.45; margin: 0.4em 0 0; text-align: left; }
+.equipment-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1em; margin: 1em 0 2em; }
+.equipment-grid figure { margin: 0; }
+.equipment-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+.equipment-grid figcaption { font-size: 0.75em; }

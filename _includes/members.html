@@ -1,0 +1,10 @@
+<div class="members-grid">
+{% for m in site.data.members %}
+  <div class="member-card">
+    {% if m.photo != "" %}<img class="member-photo" src="{{ m.photo | relative_url }}" alt="{{ m.name }}">{% else %}<div class="member-photo member-photo--empty"></div>{% endif %}
+    <div class="member-name">{{ m.name }}</div>
+    <div class="member-role">{{ m.role }}</div>
+    {% if m.bio != "" %}<p class="member-bio">{{ m.bio }}</p>{% endif %}
+  </div>
+{% endfor %}
+</div>

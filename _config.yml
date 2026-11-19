@@ -40,6 +40,9 @@ google_site_verification: ""
 exclude:
   - lab_pictures
   - conference_pictures
+  - student_pictures
+  - Equipment
+  - CVs
   - vendor
   - Gemfile
   - Gemfile.lock

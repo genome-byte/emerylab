@@ -33,15 +33,20 @@ His research is fundamentally interdisciplinary, integrating ancient DNA genomic
 
 ## Lab Members
 
-- **Arianna Cozzarelli**, MA/PhD Student. Medieval Nubian population history using ancient genome-wide data from Ghazali and Old Dongola, Sudan.
-- **Eric Hauptman**, MS Student. Climatic and methodological correlates of post-mortem damage in ancient mitochondrial genomes.
-- **Nathaniel Plummer**, MS Student. Imputation and likelihood-based refinement of ancient mitochondrial genomes.
-- **Petra Peretin**, MA/PhD Student.
-- **Sarah Gilleland**, MA/PhD Student. Sedimentary DNA for palaeoenvironmental reconstruction at Poverty Point, Louisiana.
+{% include members.html %}
 
-<figure>
-  <img src="/assets/images/lab_group.jpg" alt="B-BAD Lab members at the CABA 2026 meeting in Montreal" style="max-width: 420px;">
-  <figcaption>B-BAD Lab members at the Canadian Association for Biological Anthropology meeting, Montreal, October 2026.</figcaption>
+<figure class="half">
+  <img src="/assets/images/people/cozzarelli_lab.jpg" alt="Arianna Cozzarelli pipetting in the teaching lab">
+  <img src="/assets/images/people/nicola_lab.jpg" alt="Nicola at the bench">
+  <img src="/assets/images/people/hauptman_lab.jpg" alt="Eric Hauptman at the bench">
+  <img src="/assets/images/people/gilleland_lab.jpg" alt="Sarah Gilleland pipetting">
+  <figcaption>B-BAD Lab students at the bench.</figcaption>
+</figure>
+
+<figure class="half">
+  <img src="/assets/images/lab_whiteboard.jpg" alt="Dr. Emery walking through double-stranded library preparation at the whiteboard">
+  <img src="/assets/images/lab_group.jpg" alt="B-BAD Lab members at the CABA 2026 meeting in Montreal">
+  <figcaption>Left: working through double-stranded library prep at the whiteboard. Right: lab members at the Canadian Association for Biological Anthropology meeting, Montreal, October 2026.</figcaption>
 </figure>
 
 ## Alumni
