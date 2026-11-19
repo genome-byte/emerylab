@@ -39,22 +39,26 @@ His research is fundamentally interdisciplinary, integrating ancient DNA genomic
   <img src="/assets/images/people/cozzarelli_lab.jpg" alt="Arianna Cozzarelli pipetting in the teaching lab">
   <img src="/assets/images/people/nicola_lab.jpg" alt="Nicola at the bench">
   <img src="/assets/images/people/hauptman_lab.jpg" alt="Eric Hauptman at the bench">
-  <img src="/assets/images/people/gilleland_lab.jpg" alt="Sarah Gilleland pipetting">
+  <img src="/assets/images/people/boudreaux_lab.jpg" alt="Sara Boudreaux pipetting">
   <figcaption>B-BAD Lab students at the bench.</figcaption>
 </figure>
 
-<figure class="half">
+<figure>
   <img src="/assets/images/lab_whiteboard.jpg" alt="Dr. Emery walking through double-stranded library preparation at the whiteboard">
-  <img src="/assets/images/lab_group.jpg" alt="B-BAD Lab members at the CABA 2026 meeting in Montreal">
-  <figcaption>Left: working through double-stranded library prep at the whiteboard. Right: lab members at the Canadian Association for Biological Anthropology meeting, Montreal, October 2026.</figcaption>
+  <figcaption>Working through double-stranded library prep at the whiteboard.</figcaption>
 </figure>
+
+## Affiliate Members
+
+- **Nathaniel Plummer**, MS. Imputation and likelihood-based refinement of ancient mitochondrial genomes.
+- **Benjamin Miller**, MA, 2024. Palaeoproteomic and isotopic analysis of Unangax̂ whale bone from the Aleutian Islands.
+
 
 ## Alumni
 
 - **Maya Cowen**, MA/PhD, 2026
 - **Hayley Mann**, MA/PhD, 2026
 - **Carita Tham**, MA, University of Waterloo, 2025 (external advisor)
-- **Benjamin Miller**, MA, 2024
 
 ## Our Values
 
