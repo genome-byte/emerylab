@@ -25,8 +25,12 @@ permalink: /equipment/
 - Thermal Cycler XT96 Gradient with Display (4x)
 - Gel electrophoresis docks
 
+**Computing**
+
+- GRU, the lab's dedicated compute server (96-core CPU; 500 GB RAM; 32 TB storage)
+- Bearcat mini-stack computing cluster (64-core CPU; 250 GB RAM; 20 TB storage), provided through the Indiana University Jetstream2 initiative, supported by the National Science Foundation
+
 **Supporting Instrumentation**
 
-- Bearcat mini-stack computing cluster (64-core CPU; 250 GB RAM; 20 TB storage)
 - Materials for single- and double-stranded DNA library preparation
 - Materials for in-solution capture/enrichment
