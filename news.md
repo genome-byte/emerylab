@@ -10,4 +10,4 @@ permalink: /news/
 - **June 2026.** Dr. Emery visited Taxila, Pakistan, for fieldwork and an invited lecture at the Taxila Institute of Archaeology and Civilization, Quaid-i-Azam University.
 - **July 2025.** Dr. Emery was interviewed by the *New York Times* for "How New DNA Science Could Help More Families of the Missing."
 - **2025.** The lab received a National Science Foundation ACCESS allocation to support cloud-based high-performance computing for genomics education at Binghamton.
-- **March 2024.** [Reading the bones: a technique used for extracting ancient DNA useful for ID'ing burned bodies](https://www.binghamton.edu/news/), BingUNews.
+- **March 2024.** [Reading the bones: a technique used for extracting ancient DNA useful for ID'ing burned bodies](https://www.binghamton.edu/news/story/4772/reading-the-bones-a-technique-used-for-extracting-ancient-dna-useful-for-iding-burned-bodies), BingUNews.
