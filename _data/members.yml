@@ -1,6 +1,6 @@
 current:
   - name: Arianna Cozzarelli
-    role: MA/PhD Student
+    role: PhD Student
     photo: /assets/images/people/cozzarelli.jpg
     bio: Medieval Nubian population history using ancient genome-wide data from Ghazali and Old Dongola, Sudan.
   - name: Eric Hauptman
@@ -12,11 +12,11 @@ current:
     photo: /assets/images/people/boudreaux.jpg
     bio: ""
   - name: Mary Lennox
-    role: Lab Member
+    role: MS Student
     photo: /assets/images/people/mary.jpg
     bio: ""
   - name: Nicola Murray
-    role: Lab Member
+    role: MA/PhD Student
     photo: /assets/images/people/nicola.jpg
     bio: ""
 former:
