@@ -4,7 +4,12 @@ title: "Join the B-BAD Lab"
 permalink: /join/
 ---
 
-We are currently seeking motivated students, postdoctoral researchers, and collaborators interested in ancient DNA, palaeogenomics, stable isotope analysis, and archaeological science.
+<figure class="bench-photo">
+  <img src="/assets/images/people/mary_lab.jpg" alt="Mary Lennox pipetting at the bench">
+  <figcaption>Mary Lennox at the bench.</figcaption>
+</figure>
+
+We are currently seeking motivated students, postdoctoral researchers, and collaborators interested in ancient DNA, paleogenomics, stable isotope analysis, and archaeological science.
 
 ### Opportunities for Students
 
@@ -13,7 +18,7 @@ We are currently seeking motivated students, postdoctoral researchers, and colla
 
 ### What We Look For
 
-- Strong interest in archaeological science(s), including genomics, stable isotope analysis, and palaeoproteomics.
+- Strong interest in archaeological science(s), including genomics, stable isotope analysis, and paleoproteomics.
 - Commitment to ethical research and collaborative science.
 - Curiosity, creativity, and resilience — working with ancient materials is challenging but rewarding.
 

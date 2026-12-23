@@ -22,7 +22,7 @@ The B-BAD Lab is committed to rigorous laboratory practices, ethical ancient DNA
 
 1. Ancient DNA (mitochondrial, nuclear, pathogen aDNA)
 2. Stable isotope analysis (strontium, oxygen, carbon, nitrogen)
-3. Palaeogenomics and bioarchaeology
+3. Paleogenomics and bioarchaeology
 4. Computational analysis and ancient population genetics
 5. Methodological innovation in ancient DNA authentication and analysis
 

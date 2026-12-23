@@ -8,7 +8,12 @@ permalink: /research/
 
 ### Migration and Mobility in the Nile Valley
 
-Using aDNA and isotopic signatures, we reconstruct the movement of ancient populations in Nubia, Upper Egypt, and surrounding regions, from the Kerma period through the Medieval era. Current work generates genome-wide data from the medieval Makurian sites of Ghazali and Old Dongola, Sudan, in collaboration with the University of Waterloo and the Polish Centre of Mediterranean Archaeology.
+<figure class="bench-photo">
+  <img src="/assets/images/people/cozzarelli_lab.jpg" alt="Arianna Cozzarelli pipetting in the teaching lab">
+  <figcaption>Arianna Cozzarelli at the bench.</figcaption>
+</figure>
+
+Using aDNA and isotopic signatures, we reconstruct the movement of ancient populations in Nubia, Upper Egypt, and surrounding regions, from the Kerma period through the medieval era. Current work generates genome-wide data from the medieval Makurian sites of Ghazali and Old Dongola, Sudan, in collaboration with the University of Waterloo and the Polish Centre of Mediterranean Archaeology.
 
 ### Roman Mobility and Migration
 
@@ -18,21 +23,30 @@ Strontium and oxygen isotope and mitochondrial genome data from Imperial Roman s
 
 Through genomic and isotopic analysis, we explore health conditions, disease patterns, and dietary strategies across ancient Nile communities.
 
-### Methodological Innovation in Ancient DNA
+### Methodological Innovation in Ancient and Forensic DNA
+
+<figure class="bench-photo">
+  <img src="/assets/images/people/hauptman_lab.jpg" alt="Eric Hauptman at the bench">
+  <figcaption>Eric Hauptman at the bench.</figcaption>
+</figure>
 
 We develop and test new methods for ancient DNA extraction, damage authentication, low-coverage genome imputation, and isotopic baseline modeling, including simulation-based evaluation of mitochondrial genome imputation.
 
-### DNA and Protein Recovery from Burned and Degraded Remains
+### DNA and Protein Recovery from Degraded Bones and Teeth
 
-Merging ancient DNA protocols with forensic workflows, we recover STR profiles, mitochondrial genomes, and genome-wide SNP data from thermally altered bones and teeth, with applications in forensic identification and archaeology.
+Merging ancient DNA protocols with forensic workflows, we recover STR profiles, mitochondrial genomes, and genome-wide SNP data from degraded bones and teeth, with applications in forensic identification and archaeology.
 
 ### Sedimentary Ancient DNA
 
 With collaborators at McMaster University and beyond, we use sedimentary ancient DNA to track ecosystem change in response to human land use, including a multi-kingdom reconstruction of the last 1,000 years at Crawford Lake, Ontario, and exploratory work at Poverty Point, Louisiana.
 
-### Palaeoproteomics and ZooMS
+### Megafaunal Paleogenomics
 
-We apply collagen peptide mass fingerprinting (ZooMS) and broader palaeoproteomic approaches to identify fragmentary faunal remains and investigate past subsistence, including Unangax̂ whaling in the Aleutian Islands.
+We apply ancient DNA and paleogenomic methods to past animal populations, including the birds of Rapa Nui and mammoths, to investigate their evolutionary history, diversity, and extinction.
+
+### Paleoproteomics
+
+We apply LC-MS/MS paleoproteomics to identify fragmentary faunal remains and investigate past subsistence, including Unangax̂ whaling in the Aleutian Islands.
 
 ## Past Research
 

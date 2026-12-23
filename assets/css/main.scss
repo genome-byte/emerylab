@@ -32,3 +32,28 @@
 .equipment-grid figure { margin: 0; }
 .equipment-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
 .equipment-grid figcaption { font-size: 0.75em; }
+
+// Single bench photo floated beside text
+figure.bench-photo {
+  float: right;
+  display: block;
+  width: 300px;
+  max-width: 45%;
+  margin: 0.3em 0 1em 1.5em;
+}
+figure.bench-photo img { width: 100%; margin-bottom: 0.3em; border-radius: 6px; }
+figure.bench-photo figcaption { font-size: 0.75em; }
+h2 { clear: both; }
+@media (max-width: 600px) {
+  figure.bench-photo { float: none; width: 100%; max-width: 100%; margin: 1em 0; }
+}
+
+// Two photos side by side at equal height (flex-grow set inline from each aspect ratio)
+.photo-pair { display: flex; gap: 1em; margin: 2em 0; }
+.photo-pair figure { display: block; margin: 0; min-width: 0; }
+.photo-pair img { width: 100%; margin-bottom: 0.3em; border-radius: 6px; }
+.photo-pair figcaption { font-size: 0.75em; }
+@media (max-width: 600px) { .photo-pair { display: block; } .photo-pair figure { margin-bottom: 1em; } }
+
+// Larger card descriptions on the landing page
+.layout--splash .feature__item .archive__item-excerpt { font-size: 0.9em; }
