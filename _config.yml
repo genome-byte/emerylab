@@ -1,5 +1,7 @@
 title: "The B-BAD Lab"
 logo: "/assets/images/bad_lab.png"
+url: "https://genome-byte.github.io"
+baseurl: "/emerylab"
 description: "The Binghamton Biomolecules and Ancient DNA Lab (B-BAD) — Exploring the Past Through Biomolecules, Genomics, and Archaeology."
 remote_theme: "mmistakes/minimal-mistakes@4.24.0"
 

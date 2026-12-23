@@ -9,7 +9,7 @@ permalink: /research/
 ### Migration and Mobility in the Nile Valley
 
 <figure class="bench-photo">
-  <img src="/assets/images/people/cozzarelli_lab.jpg" alt="Arianna Cozzarelli pipetting in the teaching lab">
+  <img src="{{ site.baseurl }}/assets/images/people/cozzarelli_lab.jpg" alt="Arianna Cozzarelli pipetting in the teaching lab">
   <figcaption>Arianna Cozzarelli at the bench.</figcaption>
 </figure>
 
@@ -26,7 +26,7 @@ Through genomic and isotopic analysis, we explore health conditions, disease pat
 ### Methodological Innovation in Ancient and Forensic DNA
 
 <figure class="bench-photo">
-  <img src="/assets/images/people/hauptman_lab.jpg" alt="Eric Hauptman at the bench">
+  <img src="{{ site.baseurl }}/assets/images/people/hauptman_lab.jpg" alt="Eric Hauptman at the bench">
   <figcaption>Eric Hauptman at the bench.</figcaption>
 </figure>
 
@@ -78,8 +78,8 @@ Our previous research examined genetic continuity and change in populations of U
 ## Conference Presentations
 
 <figure class="half">
-  <img src="/assets/images/poster_hauptman.jpg" alt="Eric Hauptman with his poster on climatic correlates of aDNA degradation at CABA 2026">
-  <img src="/assets/images/poster_cozzarelli.jpg" alt="Arianna Cozzarelli with her poster on medieval Nubian population history at CABA 2026">
+  <img src="{{ site.baseurl }}/assets/images/poster_hauptman.jpg" alt="Eric Hauptman with his poster on climatic correlates of aDNA degradation at CABA 2026">
+  <img src="{{ site.baseurl }}/assets/images/poster_cozzarelli.jpg" alt="Arianna Cozzarelli with her poster on medieval Nubian population history at CABA 2026">
   <figcaption>Eric Hauptman and Arianna Cozzarelli presenting at the Canadian Association for Biological Anthropology meeting, Montreal, October 2026.</figcaption>
 </figure>
 
@@ -109,4 +109,4 @@ Our previous research examined genetic continuity and change in populations of U
 - Emery MV. 2024. Quantifying DNA Degradation in Thermally Altered Forensic Bones and Teeth Using Ancient DNA Techniques. Center for Evolution and Medicine, Arizona State University, April 2024. [Watch on YouTube](https://youtu.be/5SQNpnzo21o).
 - Emery MV. 2024. Integrating Ancient and Forensic DNA Techniques for the Study of Charred Bones and Teeth. Department of Anthropology, University of Waterloo, March 2024.
 
-**[Read our latest publications →](/publications/)**
+**[Read our latest publications →]({{ site.baseurl }}/publications/)**

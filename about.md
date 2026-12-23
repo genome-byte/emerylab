@@ -13,18 +13,18 @@ The B-BAD Lab specializes in the ancient populations of the Nile Valley, the Med
 
 ## Our Facility
 
-The lab houses a dedicated ancient DNA clean-room suite at Binghamton University, with separate rooms for sampling, extraction, and library preparation, positive-pressure HEPA-filtered air, and full personal protective equipment protocols to prevent modern contamination. See our [equipment page](/equipment/) for instrumentation.
+The lab houses a dedicated ancient DNA clean-room suite at Binghamton University, with separate rooms for sampling, extraction, and library preparation, positive-pressure HEPA-filtered air, and full personal protective equipment protocols to prevent modern contamination. See our [equipment page]({{ site.baseurl }}/equipment/) for instrumentation.
 
 <figure class="half">
-  <img src="/assets/images/lab_cleanroom.jpg" alt="View into the sampling room of the clean-room suite">
-  <img src="/assets/images/lab_sampling.jpg" alt="Sorting sampled skeletal elements in the clean room">
+  <img src="{{ site.baseurl }}/assets/images/lab_cleanroom.jpg" alt="View into the sampling room of the clean-room suite">
+  <img src="{{ site.baseurl }}/assets/images/lab_sampling.jpg" alt="Sorting sampled skeletal elements in the clean room">
   <figcaption>Inside the B-BAD Lab clean-room suite.</figcaption>
 </figure>
 
 ## Lab Director and PI
 
 <figure class="bench-photo">
-  <img src="/assets/images/people/emery.jpg" alt="Dr. Matthew V. Emery at the bench">
+  <img src="{{ site.baseurl }}/assets/images/people/emery.jpg" alt="Dr. Matthew V. Emery at the bench">
   <figcaption>Dr. Matthew V. Emery, Lab Director and PI. Photo: Jonathan Cohen, Binghamton University.</figcaption>
 </figure>
 
@@ -47,7 +47,7 @@ His research is fundamentally interdisciplinary, integrating ancient DNA genomic
 ## Our Values
 
 <figure class="bench-photo">
-  <img src="/assets/images/people/boudreaux_lab.jpg" alt="Sara Boudreaux pipetting">
+  <img src="{{ site.baseurl }}/assets/images/people/boudreaux_lab.jpg" alt="Sara Boudreaux pipetting">
   <figcaption>Sara Boudreaux at the bench.</figcaption>
 </figure>
 
@@ -56,4 +56,4 @@ His research is fundamentally interdisciplinary, integrating ancient DNA genomic
 - Interdisciplinary collaboration
 - Mentorship and training for the next generation of biomolecular archaeologists and paleogeneticists
 
-**[Interested in joining the lab? Click here →](/join/)**
+**[Interested in joining the lab? Click here →]({{ site.baseurl }}/join/)**

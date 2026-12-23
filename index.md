@@ -40,6 +40,6 @@ At the B-BAD Lab we uncover the past using ancient DNA (aDNA), paleoproteomics, 
 {% include feature_row %}
 
 <div class="photo-pair">
-  <figure style="flex: 1400 1 0"><img src="/assets/images/fieldwork.jpg" alt="B-BAD Lab fieldwork"><figcaption>Fieldwork with the B-BAD Lab.</figcaption></figure>
-  <figure style="flex: 1079 1 0"><img src="/assets/images/people/nicola_lab.jpg" alt="Nicola Murray at the bench"><figcaption>Nicola Murray at the bench.</figcaption></figure>
+  <figure style="flex: 1400 1 0"><img src="{{ site.baseurl }}/assets/images/fieldwork.jpg" alt="B-BAD Lab fieldwork"><figcaption>Fieldwork with the B-BAD Lab.</figcaption></figure>
+  <figure style="flex: 1079 1 0"><img src="{{ site.baseurl }}/assets/images/people/nicola_lab.jpg" alt="Nicola Murray at the bench"><figcaption>Nicola Murray at the bench.</figcaption></figure>
 </div>

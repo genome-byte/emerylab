@@ -5,7 +5,7 @@ permalink: /join/
 ---
 
 <figure class="bench-photo">
-  <img src="/assets/images/people/mary_lab.jpg" alt="Mary Lennox pipetting at the bench">
+  <img src="{{ site.baseurl }}/assets/images/people/mary_lab.jpg" alt="Mary Lennox pipetting at the bench">
   <figcaption>Mary Lennox at the bench.</figcaption>
 </figure>
 
