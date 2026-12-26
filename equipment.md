@@ -2,6 +2,9 @@
 layout: single
 title: "B-BAD Lab Equipment"
 permalink: /equipment/
+header:
+  image: /assets/images/lab_window_view.jpg
+  caption: "View into the B-BAD Lab clean-room suite"
 ---
 
 <div class="equipment-grid">

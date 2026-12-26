@@ -9,7 +9,7 @@ header:
 
 At the Binghamton Biomolecules and Ancient DNA Lab (B-BAD Lab), we explore humanity's deep past through the powerful combination of ancient DNA (aDNA), paleoproteomics, stable isotope analysis, and archaeological science. Our research bridges molecular biology, anthropology, archaeology, and forensic science to answer fundamental questions about migration, ancestry, health, and adaptation.
 
-The B-BAD Lab specializes in the ancient populations of the Nile Valley, the Mediterranean, and surrounding regions, investigating how people moved, mixed, and lived across dynamic landscapes. We also develop robust pipelines to recover genetic and proteomic data from highly degraded human remains, such as burned bones and teeth, by merging ancient DNA protocols with modern forensic workflows.
+The B-BAD Lab specializes in the ancient populations of the Nile Valley, the Mediterranean, and surrounding regions, investigating how people moved, interacted, and lived across dynamic landscapes. We also develop robust pipelines to recover genetic and proteomic data from highly degraded human remains, such as burned bones and teeth, by merging ancient DNA protocols with modern forensic workflows.
 
 ## Our Facility
 
@@ -30,7 +30,7 @@ The lab houses a dedicated ancient DNA clean-room suite at Binghamton University
 
 **Dr. Matthew V. Emery**, Assistant Professor of Anthropology, Binghamton University
 
-Dr. Emery is an Assistant Professor in the Department of Anthropology at Binghamton University, with a cross-appointment in the School of Pharmacy and Pharmaceutical Sciences. He earned his PhD in Anthropology, Bioarchaeology, and Ancient DNA at McMaster University in 2017, working in the McMaster Ancient DNA Centre and Radiogenic Isotope Laboratory. He was then a Postdoctoral Research Associate in forensic genomics in the Stone Laboratory at Arizona State University, where he led National Institute of Justice funded work on DNA recovery from burned human remains, and a Senior Scientist at Astrea Forensics before joining Binghamton in 2021.
+Dr. Emery is an Assistant Professor in the Department of Anthropology at Binghamton University, with a cross-appointment in the School of Pharmacy and Pharmaceutical Sciences, and an associate researcher in the Center for Evolution and Medicine at Arizona State University. He earned his PhD in Anthropology, Bioarchaeology, and Ancient DNA at McMaster University in 2017, working in the McMaster Ancient DNA Centre and Radiogenic Isotope Laboratory. He was then a Postdoctoral Research Associate in forensic genomics in the Stone Laboratory at Arizona State University, where he led National Institute of Justice funded work on DNA recovery from burned human remains, and a Senior Scientist at Astrea Forensics before joining Binghamton in 2021.
 
 His research is fundamentally interdisciplinary, integrating ancient DNA genomics, forensic DNA methodologies, stable isotope analysis, and paleoproteomics. He develops robust pipelines to recover genetic and proteomic data from highly degraded human remains, such as burned bones and teeth, by merging ancient DNA protocols with modern forensic workflows. He has directed and supervised bioarchaeological fieldwork in the Americas, Italy, and Sudan.
 

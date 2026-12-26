@@ -2,6 +2,9 @@
 layout: single
 title: "Publications"
 permalink: /publications/
+header:
+  image: /assets/images/lab_hood_prep.jpg
+  caption: "Sample preparation in the B-BAD Lab clean room"
 toc: true
 toc_sticky: true
 ---

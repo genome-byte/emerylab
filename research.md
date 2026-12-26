@@ -52,6 +52,11 @@ We apply LC-MS/MS paleoproteomics to identify fragmentary faunal remains and inv
 
 ### Collaborative Field and Laboratory Research
 
+<figure class="bench-photo">
+  <img src="{{ site.baseurl }}/assets/images/lab_samples.jpg" alt="A lab member in full protective equipment sorting bagged samples in the clean room">
+  <figcaption>Sorting samples in the clean room.</figcaption>
+</figure>
+
 We have maintained active collaborations with archaeologists, museums, and scientific partners across North Africa, the Mediterranean, and beyond.
 
 ### Ancient Population Structure of Upper Egypt

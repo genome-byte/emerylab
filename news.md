@@ -2,6 +2,9 @@
 layout: single
 title: "News"
 permalink: /news/
+header:
+  image: /assets/images/lab_bench_window.jpg
+  caption: "At the bench in the B-BAD Lab clean-room suite"
 ---
 
 - **October 2026.** Eric Hauptman and Arianna Cozzarelli presented posters at the Canadian Association for Biological Anthropology meeting in Montreal.
