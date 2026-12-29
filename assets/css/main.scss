@@ -27,7 +27,7 @@
 .member-photo--empty { background: #e6ece9; }
 .member-name { font-weight: 700; margin-top: 0.6em; }
 .member-role { font-size: 0.8em; color: #6b7a74; text-transform: uppercase; letter-spacing: 0.04em; }
-.member-bio { font-size: 0.8em; line-height: 1.45; margin: 0.4em 0 0; text-align: left; }
+.member-card p.member-bio { font-size: 0.8em; line-height: 1.45; margin: 0.4em 0 0; text-align: left; }
 .equipment-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1em; margin: 1em 0 2em; }
 .equipment-grid figure { margin: 0; }
 .equipment-grid img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
@@ -57,3 +57,4 @@ h2 { clear: both; }
 
 // Larger card descriptions on the landing page
 .layout--splash .feature__item .archive__item-excerpt { font-size: 0.9em; }
+.member-link { display: inline-block; margin-top: 0.4em; font-size: 0.75em; }

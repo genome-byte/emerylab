@@ -5,6 +5,7 @@
     <div class="member-name">{{ m.name }}</div>
     <div class="member-role">{{ m.role }}</div>
     {% if m.bio != "" %}<p class="member-bio">{{ m.bio }}</p>{% endif %}
+    {% if m.orcid %}<a class="member-link" href="https://orcid.org/{{ m.orcid }}">ORCID</a>{% endif %}
   </div>
 {% endfor %}
 </div>
